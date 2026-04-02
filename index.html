@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Personal portfolio of ADNANE ELKOUBAI - Web Developer & Creative Artist. View projects, skills, and contact information." />
+  <title>ADNANE ELKOUBAI | Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;600;700&display=swap"
+    rel="stylesheet" />
+
+  <!-- Main Styles -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body class="dark-theme">
+  <!-- Preloader -->
+  <div id="preloader">
+    <div class="loader">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+
+  <!-- Back to top -->
+  <button id="backToTop" aria-label="Back to top">
+    ↑
+  </button>
+
+  <!-- Header / Navigation -->
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <div class="logo">
+        <span class="logo-mark">AE</span>
+        <span class="logo-text">Adnane<span> Elkoubai</span></span>
+      </div>
+
+      <nav class="nav" id="nav">
+        <ul class="nav-list">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button id="themeToggle" class="icon-btn" aria-label="Toggle dark/light mode">
+          <span class="theme-icon theme-icon-dark">☾</span>
+          <span class="theme-icon theme-icon-light">☼</span>
+        </button>
+        <button id="navToggle" class="nav-toggle" aria-label="Toggle navigation">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero">
+    <div class="hero-gradient"></div>
+    <div class="hero-particles" id="heroParticles"></div>
+    <div class="container hero-inner">
+      <div class="hero-content reveal">
+        <img src="images/AD2004.jpeg" class="adimage" >
+        <p class="hero-intro">Hello, I'm</p>
+        <h1 class="hero-name">ADNANE <span> ELKOUBAI</span></h1>
+        <h2 class="hero-title">
+          <span class="typed-static">Web Developer &nbsp;</span>
+          <span class="typed-dynamic" id="typedText"></span>
+          <span class="typed-cursor" id="typedCursor">|</span>
+        </h2>
+        <p class="hero-description">
+          I build modern, high-performance web experiences that blend
+          clean code with artistic visuals. From responsive interfaces
+          to smooth micro-interactions, I craft digital products that
+          feel as good as they look.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
+        <div class="hero-meta">
+          <span>Available for freelance projects</span>
+          <span class="dot"></span>
+          <span>Based in Morocco</span>
+        </div>
+      </div>
+      <div class="hero-aside reveal">
+        <div class="hero-card glass-card">
+          <div class="hero-avatar">
+            <div class="avatar-circle">
+              <span class="avatar-initials">AE</span>
+            </div>
+            <div class="status-dot"></div>
+          </div>
+          <div class="hero-card-body">
+            <h3>Web Developer &amp; Creative Artist</h3>
+            <p>Transforming ideas into immersive digital experiences.</p>
+            <div class="hero-tags">
+              <span>Front-end</span>
+              <span>UI/UX</span>
+              <span>Creative Coding</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section">
+    <div class="container section-inner">
+      <div class="section-header reveal">
+        <p class="section-kicker">About</p>
+        <h2 class="section-title">About Me</h2>
+        <p class="section-subtitle">
+          A blend of engineering precision and artistic sensibility.
+        </p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>
+            I'm a passionate web developer and creative artist focused on
+            building intuitive, performance-driven digital experiences.
+            I love designing interfaces that feel effortless to use, while
+            paying close attention to the underlying architecture and
+            code quality.
+          </p>
+          <p>
+            My work combines modern front-end development with a strong
+            sense of visual storytelling. I enjoy experimenting with
+            motion, gradients, and interactive elements to create unique
+            and memorable products.
+          </p>
+          <a href="https://drive.google.com/file/d/1t2dIQybJXwBIjOkS4Z05kli92zJzceja/view?usp=sharing" class="btn btn-soft" download>
+            Download CV
+          </a>
+        </div>
+
+        <div class="about-skills reveal">
+          <h3 class="about-skills-title">Core Skills</h3>
+          <div class="skill-bar">
+            <div class="skill-bar-header">
+              <span>HTML</span><span>95%</span>
+            </div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-skill="95"></div>
+            </div>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-bar-header">
+              <span>CSS</span><span>90%</span>
+            </div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-skill="90"></div>
+            </div>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-bar-header">
+              <span>JavaScript</span><span>85%</span>
+            </div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-skill="85"></div>
+            </div>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-bar-header">
+              <span>PHP</span><span>80%</span>
+            </div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-skill="80"></div>
+            </div>
+          </div>
+          <div class="skill-bar">
+            <div class="skill-bar-header">
+              <span>MySQL</span><span>80%</span>
+            </div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-skill="80"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section section-alt">
+    <div class="container section-inner">
+      <div class="section-header reveal">
+        <p class="section-kicker">Skills</p>
+        <h2 class="section-title">Technical Stack</h2>
+        <p class="section-subtitle">
+          A focused, modern toolkit for building high-quality web
+          experiences.
+        </p>
+      </div>
+
+      <div class="skills-grid">
+        <article class="skill-card glass-card reveal">
+          <div class="skill-icon html">HTML</div>
+          <h3>HTML5</h3>
+          <p>Semantic, accessible, and SEO-friendly markup.</p>
+          <div class="skill-level">
+            <span>Expert</span>
+            <div class="skill-level-bar">
+              <span style="width: 95%"></span>
+            </div>
+          </div>
+        </article>
+
+        <article class="skill-card glass-card reveal">
+          <div class="skill-icon css">CSS</div>
+          <h3>CSS3</h3>
+          <p>Responsive layouts, animations, and design systems.</p>
+          <div class="skill-level">
+            <span>Advanced</span>
+            <div class="skill-level-bar">
+              <span style="width: 90%"></span>
+            </div>
+          </div>
+        </article>
+
+        <article class="skill-card glass-card reveal">
+          <div class="skill-icon js">JS</div>
+          <h3>JavaScript</h3>
+          <p>Interactive interfaces and client-side logic.</p>
+          <div class="skill-level">
+            <span>Advanced</span>
+            <div class="skill-level-bar">
+              <span style="width: 85%"></span>
+            </div>
+          </div>
+        </article>
+
+        <article class="skill-card glass-card reveal">
+          <div class="skill-icon php">PHP</div>
+          <h3>PHP</h3>
+          <p>Server-side logic and API-driven architectures.</p>
+          <div class="skill-level">
+            <span>Proficient</span>
+            <div class="skill-level-bar">
+              <span style="width: 80%"></span>
+            </div>
+          </div>
+        </article>
+
+        <article class="skill-card glass-card reveal">
+          <div class="skill-icon db">DB</div>
+          <h3>MySQL</h3>
+          <p>Relational database design and optimization.</p>
+          <div class="skill-level">
+            <span>Proficient</span>
+            <div class="skill-level-bar">
+              <span style="width: 80%"></span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section">
+    <div class="container section-inner">
+      <div class="section-header reveal">
+        <p class="section-kicker">Projects</p>
+        <h2 class="section-title">Selected Work</h2>
+        <p class="section-subtitle">
+          A few examples of projects where design, code, and creativity
+          come together.
+        </p>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card glass-card reveal" data-project="1">
+            
+            <div class="project-image placeholder-gradient"><img src="images/theatre.jpeg" ></div>
+          <div class="project-body">
+            <h3>Directeur Club Dramatists</h3>
+            <p>
+            <!-- INSERT_YOUR_CODE -->
+              Led and revitalized a vibrant university theatre club, directing stage productions and coordinating creative workshops that bridged students from diverse backgrounds.
+            </p>
+            <button class="project-btn">View Details</button>
+            <button class="project-btn" id="githubProject1">Git Hub</button>
+              
+              
+              
+          </div>
+        </article>
+
+        <article class="project-card glass-card reveal" data-project="2">
+          <div class="project-image placeholder-gradient"></div>
+          <div class="project-body">
+            <h3>Minimalist E-commerce Concept</h3>
+            <p>
+              A clean online store interface focused on product
+              storytelling and intuitive browsing.
+            </p>
+            <button class="project-btn">View Details</button>
+            <button class="project-btn" id="githubProject2">Git Hub</button>        
+              
+          </div>
+        </article>
+
+        <article class="project-card glass-card reveal" data-project="3">
+          <div class="project-image placeholder-gradient"></div>
+          <div class="project-body">
+            <h3>Dashboard & Analytics UI</h3>
+            <p>
+              A responsive dashboard with charts, filters, and subtle
+              micro-interactions for data exploration.
+            </p>
+            <button class="project-btn">View Details</button>
+            <button class="project-btn" id="githubProject3">Git Hub</button>
+              
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Project Modal -->
+  <div id="projectModal" class="modal">
+    <div class="modal-backdrop"></div>
+    <div class="modal-dialog glass-card">
+      <button class="modal-close" id="modalClose" aria-label="Close project details">
+        ×
+      </button>
+      <div class="modal-content">
+        <h3 id="modalTitle">Project Title</h3>
+        <p id="modalDescription">
+          Project description will appear here.
+        </p>
+        <ul id="modalDetails" class="modal-details"></ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Services Section -->
+  <section id="services" class="section section-alt">
+    <div class="container section-inner">
+      <div class="section-header reveal">
+        <p class="section-kicker">Services</p>
+        <h2 class="section-title">What I Offer</h2>
+        <p class="section-subtitle">
+          From concept to production-ready experiences, I help brands and
+          individuals build a strong digital presence.
+        </p>
+      </div>
+
+      <div class="services-grid">
+        <article class="service-card glass-card reveal">
+          <h3>Web Development</h3>
+          <p>
+            Responsive, accessible, and performant websites built with
+            modern front-end and back-end technologies.
+          </p>
+          <ul>
+            <li>Custom website development</li>
+            <li>Landing pages & portfolios</li>
+            <li>Optimization & refactoring</li>
+          </ul>
+        </article>
+
+        <article class="service-card glass-card reveal">
+          <h3>UI/UX Design</h3>
+          <p>
+            Clean, intuitive interfaces with a clear visual hierarchy and
+            thoughtful micro-interactions.
+          </p>
+          <ul>
+            <li>Interface design systems</li>
+            <li>Interactive prototypes</li>
+            <li>Design audits & improvements</li>
+          </ul>
+        </article>
+
+        <article class="service-card glass-card reveal">
+          <h3>Database Development</h3>
+          <p>
+            Structured and scalable data solutions tailored to your
+            application's needs.
+          </p>
+          <ul>
+            <li>Database schema design</li>
+            <li>MySQL integration</li>
+            <li>Performance tuning</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section">
+    <div class="container section-inner">
+      <div class="section-header reveal">
+        <p class="section-kicker">Contact</p>
+        <h2 class="section-title">Let’s Collaborate</h2>
+        <p class="section-subtitle">
+          Have a project in mind or just want to say hello? Reach out and
+          let's build something meaningful together.
+        </p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <h3>Contact Details</h3>
+          <p>
+            I'm open to freelance work, collaborations, and creative
+            partnerships. Feel free to get in touch via the form or
+            through my social channels.
+          </p>
+          <ul class="contact-list">
+            <li><span>Email:</span> <a href="mailto:adnane@example.com">elkoubaiadnane2004@gmail.com</a></li>
+            <li><span>Num :</span> <a href="http://wa.me/+212644750954">+212644750954</a></li>
+            <li><span>Location:</span> Morocco</li>
+          </ul>
+          <div class="social-links">
+            <a href="https://github.com/elkoubai2004" aria-label="GitHub" class="social-link">
+              <span>GitHub</span>
+            </a>
+            <a href="#" aria-label="LinkedIn" class="social-link">
+              <span>LinkedIn</span>
+            </a>
+          </div>
+        </div>
+
+        <form id="contactForm" class="contact-form glass-card reveal" novalidate>
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required />
+            <span class="error-message" data-for="name"></span>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required />
+            <span class="error-message" data-for="email"></span>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Tell me about your project" required></textarea>
+            <span class="error-message" data-for="message"></span>
+          </div>
+          <button type="submit" class="btn btn-primary full-width">Send Message</button>
+          <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> ADNANE ELKOUBAI. All rights reserved.</p>
+      <p class="footer-secondary">Designed &amp; developed with Adnane Elkoubai.</p>
+    </div>
+  </footer>
+
+  <!-- Main Script -->
+  <script src="js/main.js"></script>
+</body>
+
+</html>
+
